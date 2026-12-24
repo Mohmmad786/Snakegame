@@ -1,4 +1,7 @@
 <img width="752" height="790" alt="IMG-20261224-WA0000" src="https://github.com/user-attachments/assets/75187c5e-f10f-4adf-b967-cdc3e80d3ad6" />
+
+
+
 🐍 Snake Game in Python
 
 A classic 2D arcade Snake Game built using Python's built-in turtle module. Guide the snake across the board to eat food, grow longer, and beat your high score without hitting the walls or your own tail.
@@ -27,13 +30,13 @@ Prerequisites
 Installation & Running
 
 1. Clone the repository:bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone  https://github.com/Mohmmad786/Snakegame.git
+cd Snakegame
 Use code with caution.
 2. Run the game:bash
 python main.py
 Use code with caution.
-(Replace main.py with your actual Python filename if different.)
+(Replace main.py with youyourtual Python filename if different.)
 
 🛠️ Built With
 
